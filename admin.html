@@ -1,17 +1,1 @@
-<!doctype html>
-<html lang="uk">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Редагування недоступне</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body class="preview-page">
-<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">П</span><span>Педагогічне<br>портфоліо</span></a><a class="back" href="index.html">← Повернутися на сайт</a></header>
-<main class="document">
-<h1>Панель редагування вимкнена</h1>
-<p>Редагування через публічну сторінку вимкнено. Відвідувачі можуть лише переглядати портфоліо.</p>
-<p><a class="textlink" href="index.html">Повернутися до портфоліо</a></p>
-</main>
-</body>
-</html>
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Редагування портфоліо</title><link rel="stylesheet" href="style.css"></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">П</span>Педагогічне портфоліо</a><a class="top-cta" href="index.html">Переглянути сайт ↗</a></header><main class="admin-wrap"><p class="eyebrow">ПАНЕЛЬ КЕРУВАННЯ</p><h1 style="font:500 42px 'Playfair Display';color:#173f30">Редагування сайту</h1><p style="color:#65756a;line-height:1.7">Тут можна змінити тексти сторінок, назви розділів і список документів. Після змін завантаж оновлений пакет та заміни файли в GitHub.</p><div class="admin-note"><b>Як зберігаються зміни:</b> ця панель готує оновлений ZIP сайту на твоєму комп’ютері. Щоб зміни з’явилися для всіх відвідувачів, розпакуй ZIP і завантаж його вміст у свій GitHub-репозиторій замість старих файлів. Не потрібно редагувати код вручну.</div><section class="admin-card"><h2>Головна сторінка</h2><label>Назва сайту</label><input id="siteTitle"><label>Заголовок головної</label><input id="heroTitle"><label>Короткий опис</label><textarea id="heroText"></textarea></section><section class="admin-card"><h2>1. Про мене</h2><label>Заголовок розділу</label><input id="aboutTitle"><label>Текст про себе</label><textarea id="aboutText"></textarea></section><section class="admin-card"><h2>2. Місце проходження практики</h2><label>Заголовок розділу</label><input id="placeTitle"><label>Назва закладу, місто, терміни та опис</label><textarea id="placeText"></textarea></section><section class="admin-card"><h2>Назви розділів матеріалів</h2><div id="categoryEdit"></div></section><section class="admin-card"><h2>Матеріали та документи</h2><p>Можна змінити назву документа або розділ. Для додавання нових документів вибери файли нижче.</p><div id="docList"></div><label>Додати нові файли (DOCX, PDF, PPTX тощо)</label><input type="file" id="newFiles" multiple><label>Розділ для нових файлів</label><select id="newCategory"><option value="planning">Планування практики</option><option value="lessons">Конспекти уроків</option><option value="games">Дидактичні матеріали</option><option value="experience">Педагогічний досвід</option><option value="characteristics">Характеристики та опис класу</option><option value="other">Інші матеріали</option></select><p id="newFileStatus" style="font-size:12px;color:#607365"></p></section><section class="admin-card"><h2>Текст розділу матеріалів</h2><label>Заголовок</label><input id="introTitle"><label>Опис</label><textarea id="introText"></textarea></section><div class="admin-actions"><button class="admin-btn" id="downloadZip">Завантажити оновлений сайт (ZIP)</button><button class="admin-btn secondary" id="reset">Скасувати незбережені зміни</button></div><p id="status" style="font-size:13px;color:#42634e"></p></main><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script><script src="admin.js"></script></body></html>
